@@ -1,0 +1,14 @@
+gradle-wrapper.jar
+/.gradle
+/captures/
+/gradlew
+/gradlew.bat
+/local.properties
+GeneratedPluginRegistrant.java
+.kotlin/
+build/
+
+# Signing credentials (keep out of version control)
+key.properties
+*.jks
+*.keystore
